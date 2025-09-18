@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    height: 60px;
+    background-color: black;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin-left: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    list-style: none;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: red;
+}
+
+.hero .hero-section-img {
+    height: 400px;
+    background-image: url("WhatsApp\ Image\ 2025-07-10\ at\ 12.46.06_7c2ab139.jpg");
+    background-position: top 10% center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-section-img .hero-content {
+    text-align: center;
+    position: relative;
+    top: 40%;
+    color: #fff;
+    
+}
+
+
+.hero-section-img .hero-content h1{
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+.hero-section-img .hero-content p{
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+
+}
+.hero-section-img .hero-content button{
+    background-color: blue;
+    width: 120px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid white;
+    margin-top: 1rem;
+}
+.hero-section-img .hero-content button a{
+    color: #fff;
+    text-decoration: none;
+
+}
+.hero-section-img .hero-content button a{
+    
+}
+
+#box-content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 50px auto;
+}
+
+#box-content .box{
+    height: 100px;
+    width: 250px;
+    background-color: #494646;
+    box-shadow: 6px 3px 20px salmon;
+    color: #fff;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+#box-content .box h3{
+    margin-top: 10px;
+    font-weight: bold;
+}
+#box-content .box2 h3{
+    margin-top: 15px;
+}
